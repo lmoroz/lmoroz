@@ -16,6 +16,20 @@ Here are some ideas to get you started:
 <div id="stats" align="center" style="display: flex; flex-direction: column;">
     <h2>:fire: My Stats</h2>
     <img alt="Visitors" src="https://komarev.com/ghpvc/?username=lmoroz&label=Profile%20Visits&style=for-the-badge" />
+    <picture style="margin-bottom: 10px;">
+        <source
+            media="(prefers-color-scheme: dark)"
+            srcset="https://github-stats-extended.vercel.app/api?username=lmoroz&show_icons=true&line_height=25&hide=stars&card_width=650&custom_title=Overall%20data&bg_color=000000&icon_color=ffffff&text_color=ffffff&title_color=ffffff&border_color=000000"
+        />
+        <source
+            media="(prefers-color-scheme: light)"
+            srcset="https://github-stats-extended.vercel.app/api?username=lmoroz&show_icons=true&line_height=25&hide=stars&card_width=650&custom_title=Overall%20data&bg_color=ffffff&icon_color=000000&text_color=000000&title_color=000000&border_color=ffffff"
+        />
+        <img
+            alt="GitHub Stats"
+            src="https://github-stats-extended.vercel.app/api?username=lmoroz&show_icons=true&line_height=25&hide=stars&card_width=650&custom_title=Overall%20data&bg_color=000000&icon_color=ffffff&text_color=ffffff&title_color=ffffff&border_color=000000"
+        />
+    </picture>
     <div style="display: flex; align-items: center;">
 	<picture style="margin-bottom: 10px;">
 	<source
